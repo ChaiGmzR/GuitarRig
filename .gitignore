@@ -1,0 +1,26 @@
+# Build output
+build/
+CMakeCache.txt
+CMakeFiles/
+
+# IDE files
+.vs/
+.vscode/
+*.vcxproj*
+*.sln
+*.suo
+*.user
+
+# Compiled binaries
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.o
+*.vst3
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
